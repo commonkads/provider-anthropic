@@ -1,6 +1,6 @@
 {
   "name": "@commonkads/provider-anthropic",
-  "version": "0.7.0",
+  "version": "0.8.0",
   "description": "Anthropic Claude provider implementation for the CommonKADS engine",
   "type": "module",
   "author": "Rob Proper",
@@ -32,7 +32,7 @@
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.3.0",
-    "@commonkads/engine": "^0.8.0"
+    "@commonkads/engine": "^0.11.0"
   },
   "devDependencies": {
     "@eslint/js": "^9.39.5",
